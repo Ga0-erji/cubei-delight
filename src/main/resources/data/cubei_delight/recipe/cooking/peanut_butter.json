@@ -1,0 +1,14 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "cubei_delight:peanut",
+    "cubei_delight:peanut",
+    "cubei_delight:peanut"
+  ],
+  "result": {
+    "count": 1,
+    "id": "cubei_delight:peanut_butter"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

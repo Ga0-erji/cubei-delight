@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    "cubei_delight:shell_meat",
+    "minecraft:ghast_tear",
+    "minecraft:blue_dye"
+  ],
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "result": {
+    "count": 1,
+    "id": "cubei_delight:melancholy_shell_soup"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cubei_delight:photo_fragment",
+    "cubei_delight:photo_fragment",
+    "cubei_delight:photo_fragment",
+    "cubei_delight:photo_fragment"
+  ],
+  "result": {
+    "id": "cubei_delight:photo",
+    "count": 1
+  }
+}

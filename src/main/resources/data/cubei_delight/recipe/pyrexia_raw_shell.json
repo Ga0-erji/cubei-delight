@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cubei_delight:compressed_raw_shell_1",
+    "cubei_delight:chili"
+  ],
+  "result": {
+    "id": "cubei_delight:pyrexia_raw_shell",
+    "count": 1
+  }
+}

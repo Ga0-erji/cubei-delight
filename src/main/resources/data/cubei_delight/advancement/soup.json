@@ -1,0 +1,19 @@
+{
+  "parent": "cubei_delight:cut_shell",
+  "display": {
+    "icon": { "id": "cubei_delight:melancholy_shell_soup" },
+    "title": { "translate": "advancements.cubei_delight.soup.title" },
+    "description": { "translate": "advancements.cubei_delight.soup.description" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "consume_soup": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": { "items": "cubei_delight:melancholy_shell_soup" }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "cubei_delight:raw_shell"
+  },
+  "result": {
+    "id": "cubei_delight:compressed_raw_shell_1",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "cubei_delight:cut_shell",
+  "display": {
+    "icon": { "id": "cubei_delight:photo" },
+    "title": { "translate": "advancements.cubei_delight.photo.title" },
+    "description": { "translate": "advancements.cubei_delight.photo.description" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_photo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [ { "items": "cubei_delight:photo" } ]
+      }
+    }
+  }
+}

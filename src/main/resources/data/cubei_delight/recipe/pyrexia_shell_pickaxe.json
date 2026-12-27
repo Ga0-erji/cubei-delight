@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "sss",
+    " a ",
+    " a "
+  ],
+  "key": {
+    "s": "cubei_delight:pyrexia_raw_shell",
+    "a": "minecraft:stick"
+  },
+  "result": {
+    "id": "cubei_delight:pyrexia_shell_pickaxe",
+    "count": 1
+  }
+}

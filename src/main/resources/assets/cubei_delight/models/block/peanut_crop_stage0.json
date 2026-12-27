@@ -1,0 +1,7 @@
+{
+  "render_type": "minecraft:cutout",
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "cubei_delight:block/peanut_crop_stage0"
+  }
+}

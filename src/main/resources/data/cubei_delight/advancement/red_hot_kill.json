@@ -1,0 +1,19 @@
+{
+  "parent": "cubei_delight:root",
+  "display": {
+    "icon": { "id": "cubei_delight:pyrexia_shell_sword" },
+    "title": { "translate": "advancements.cubei_delight.red_hot_kill.title" },
+    "description": { "translate": "advancements.cubei_delight.red_hot_kill.description" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "kill_zombie": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": { "type": "minecraft:zombie" }
+      }
+    }
+  }
+}

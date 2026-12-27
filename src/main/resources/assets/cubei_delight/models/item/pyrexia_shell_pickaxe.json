@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "cubei_delight:item/pyrexia_shell_pickaxe"
+  }
+}

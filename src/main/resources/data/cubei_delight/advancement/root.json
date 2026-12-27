@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": { "id": "cubei_delight:raw_shell" },
+    "title": { "translate": "advancements.cubei_delight.root.title" },
+    "description": { "translate": "advancements.cubei_delight.root.description" },
+    "background": "cubei_delight:gui/advancements/backgrounds/shell_bg",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_raw_shell": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [ { "items": "cubei_delight:raw_shell" } ]
+      }
+    }
+  }
+}

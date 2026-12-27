@@ -1,0 +1,19 @@
+{
+  "parent": "cubei_delight:root",
+  "display": {
+    "icon": { "id": "cubei_delight:shell" },
+    "title": { "translate": "advancements.cubei_delight.cut_shell.title" },
+    "description": { "translate": "advancements.cubei_delight.cut_shell.description" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_shell": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [ { "items": "cubei_delight:shell" } ]
+      }
+    }
+  }
+}

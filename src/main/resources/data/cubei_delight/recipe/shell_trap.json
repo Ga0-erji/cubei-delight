@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ASA",
+    "SSS",
+    "ASA"
+  ],
+  "key": {
+    "A": "minecraft:stick",
+    "S": "#minecraft:planks"
+  },
+  "result": {
+    "id": "cubei_delight:shell_trap",
+    "count": 1
+  }
+}

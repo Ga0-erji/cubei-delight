@@ -1,0 +1,8 @@
+{
+  "parent": "cubei_delight:block/shell_trap",
+  "textures": {
+    "particle": "cubei_delight:block/super_shell_trap",
+    "wood": "cubei_delight:block/super_shell_trap",
+    "inner": "cubei_delight:block/super_shell_trap"
+  }
+}

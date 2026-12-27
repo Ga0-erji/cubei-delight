@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "STS",
+    "SSS"
+  ],
+  "key": {
+    "S": "cubei_delight:shell",
+    "T": "cubei_delight:shell_trap"
+  },
+  "result": {
+    "id": "cubei_delight:super_shell_trap",
+    "count": 1
+  }
+}

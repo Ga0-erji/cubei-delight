@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cubei_delight:compressed_raw_shell_1",
+    "cubei_delight:peanut_butter"
+  ],
+  "result": {
+    "id": "cubei_delight:sauce_raw_shell",
+    "count": 1
+  }
+}
