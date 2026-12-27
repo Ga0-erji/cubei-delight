@@ -3,13 +3,12 @@
 	"id": "cubei_delight",
 	"version": "${version}",
 	"name": "Cubei Delight",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "一款面向 Minecraft 1.21.11 的 Fabric 烹饪与探索模组，包含粗贝、花生、辣椒以及以粗贝为主题的特色料理。",
 	"authors": [
-		"Me!"
+		"Cubei"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/Ga0-erji/cubei-delight"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/cubei_delight/icon.png",
